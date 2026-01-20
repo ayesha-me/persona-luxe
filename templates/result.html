@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Your Results | Persona Luxe</title>
+</head>
+<body>
+    <div class="lux-wrapper" style="text-align: center;">
+        <p class="brand-line">Editorial Profile Ready</p>
+        <h1>{{ data.title }}</h1>
+        <p style="color: #666; margin-top: 20px; font-weight: 300;">{{ data.desc }}</p>
+
+        <div class="palette-display">
+            {% for color in data.colors %}
+            <div class="color-swatch" style="background-color: {{ color }};">
+                <div class="swatch-label">
+                    <strong>{{ data.names[loop.index0] }}</strong><br>
+                    <span style="opacity: 0.6; font-size: 0.6rem;">{{ color }}</span>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="info-card">
+            <h3 class="card-heading">The Style Note</h3>
+            <p class="card-text">{{ data.style_tip }}</p>
+            
+            <hr style="border:0; border-top: 1px solid #eee; margin: 20px 0;">
+            
+            <h3 class="card-heading">Pro Tip</h3>
+            <p class="card-text" style="font-style: italic;">"{{ data.pro_tip }}"</p>
+        </div>
+
+        <div class="wardrobe-section">
+            <h3 class="card-heading">Wardrobe Essentials</h3>
+            <div class="wardrobe-grid">
+                {% for item in data.wardrobe %}
+                <div class="wardrobe-item">{{ item }}</div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <a href="/" class="retake-link">← RETAKE CONSULTATION</a>
+    </div>
+</body>
+</html>

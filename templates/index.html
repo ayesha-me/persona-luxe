@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Persona Luxe | AI Consultation</title>
+</head>
+<body>
+    <div class="lux-wrapper">
+        <p class="brand-line">Private Consultation</p>
+        <h1>Persona Luxe</h1>
+        
+        <form action="/recommend" method="POST">
+            <span class="section-title">01 / The Undertone</span>
+            <p class="question-text">Look at your wrist veins. Are they greenish or blueish?</p>
+            <p class="consult-hint">This helps us determine if your blood has warm or cool pigments.</p>
+            <div class="grid-options">
+                <label>
+                    <input type="radio" name="veins" value="green" required>
+                    <div class="lux-option">Warm / Greenish</div>
+                </label>
+                <label>
+                    <input type="radio" name="veins" value="blue">
+                    <div class="lux-option">Cool / Blue-Violet</div>
+                </label>
+            </div>
+
+            <span class="section-title">02 / Metallic Affinity</span>
+            <p class="question-text">Which jewelry makes your skin look more 'alive'?</p>
+            <p class="consult-hint">Gold interacts with yellow undertones; Silver interacts with pink ones.</p>
+            <div class="grid-options">
+                <label>
+                    <input type="radio" name="jewelry" value="gold" required>
+                    <div class="lux-option">Yellow Gold</div>
+                </label>
+                <label>
+                    <input type="radio" name="jewelry" value="silver">
+                    <div class="lux-option">Polished Silver</div>
+                </label>
+            </div>
+
+            <span class="section-title">03 / Solar Reaction</span>
+            <p class="question-text">How does your skin respond to the afternoon sun?</p>
+            <p class="consult-hint">Melanin reaction is a key indicator of your base skin depth.</p>
+            <div class="grid-options">
+                <label>
+                    <input type="radio" name="sun" value="tan" required>
+                    <div class="lux-option">Tans Easily</div>
+                </label>
+                <label>
+                    <input type="radio" name="sun" value="burn">
+                    <div class="lux-option">Burns Quickly</div>
+                </label>
+            </div>
+
+            <span class="section-title">04 / Visual Contrast</span>
+            <p class="question-text">Is there a strong difference between your hair and skin color?</p>
+            <p class="consult-hint">Contrast determines if you should wear bold patterns or soft solids.</p>
+            <div class="grid-options">
+                <label>
+                    <input type="radio" name="contrast" value="high" required>
+                    <div class="lux-option">Strong & Bold</div>
+                </label>
+                <label>
+                    <input type="radio" name="contrast" value="low">
+                    <div class="lux-option">Soft & Tonal</div>
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Reveal My Editorial Profile</button>
+        </form>
+    </div>
+</body>
+</html>

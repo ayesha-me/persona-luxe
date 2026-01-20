@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Inter:wght@200;400;600&display=swap');
+
+:root {
+    --primary-black: #121212;
+    --luxury-gold: #b5985a;
+    --soft-cream: #fcfaf7;
+    --card-border: #e8e4de;
+}
+
+body { background-color: var(--soft-cream); font-family: 'Inter', sans-serif; margin: 0; padding: 60px 20px; display: flex; justify-content: center; }
+
+.lux-wrapper { max-width: 750px; width: 100%; background: white; padding: 60px; box-shadow: 0 40px 100px rgba(0,0,0,0.03); border: 1px solid rgba(0,0,0,0.05); }
+
+h1 { font-family: 'Bodoni Moda', serif; font-size: 3.5rem; text-align: center; margin-bottom: 0; letter-spacing: -2px; }
+
+.brand-line { text-align: center; text-transform: uppercase; letter-spacing: 5px; font-size: 0.7rem; color: var(--luxury-gold); margin-bottom: 60px; font-weight: 600; }
+
+.section-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--luxury-gold); margin-bottom: 5px; display: block; }
+
+.question-text { font-size: 1.1rem; font-weight: 400; margin-bottom: 5px; color: #1a1a1a; }
+
+.consult-hint { font-size: 0.8rem; font-weight: 300; color: #888; margin-bottom: 20px; font-style: italic; }
+
+/* Selection Cards */
+.grid-options { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 45px; }
+
+.lux-option { border: 1px solid var(--card-border); padding: 25px; text-align: center; cursor: pointer; transition: 0.4s ease; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+
+input[type="radio"] { display: none; }
+
+input[type="radio"]:checked + .lux-option { background: var(--primary-black); color: white; border-color: var(--primary-black); }
+
+.btn-submit { width: 100%; padding: 24px; background: var(--primary-black); color: white; text-transform: uppercase; letter-spacing: 4px; font-size: 0.8rem; border: none; cursor: pointer; margin-top: 20px; }
+
+.btn-submit:hover { background: var(--luxury-gold); }
+
+/* Result Palette */
+.palette-display { display: flex; height: 350px; margin: 40px 0; gap: 8px; }
+
+.color-swatch { flex: 1; display: flex; align-items: flex-end; padding: 15px; color: white; transition: flex 0.6s ease; border-radius: 2px; }
+
+.color-swatch:hover { flex: 3; }
+
+.swatch-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; }
+
+/* Info Cards */
+.info-card { background: #fafafa; padding: 35px; text-align: left; border-left: 4px solid var(--luxury-gold); margin-top: 30px; }
+
+.card-heading { font-family: 'Bodoni Moda', serif; font-size: 1.6rem; font-style: italic; margin: 0 0 10px 0; }
+
+.card-text { font-size: 0.95rem; color: #444; line-height: 1.6; }
+
+/* Wardrobe Grid */
+.wardrobe-section { margin-top: 40px; text-align: left; }
+
+.wardrobe-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+
+.wardrobe-item { border-bottom: 1px solid #eee; padding: 10px 0; font-size: 0.9rem; color: #333; }
+
+.retake-link { display: inline-block; margin-top: 50px; color: #1a1a1a; text-decoration: none; font-size: 0.75rem; letter-spacing: 3px; font-weight: 600; border-bottom: 1px solid var(--luxury-gold); padding-bottom: 5px; }
